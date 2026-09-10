@@ -14,6 +14,9 @@ https://cast.talenttv.lk/hls/mcrlo1ygwpu8x4bj/index.m3u8
 #EXTINF:-1 tvg-logo="https://sri-lanka.mom-gmr.org/uploads/tx_lfrogmom/media/13515-1360_import.png" group-title="Sri Lanka",Swarnavahini
 https://teledrama.ebc.lk/TTT/proxy.php
 
+#EXTINF:-1 tvg-logo="https://www.mmctvusa.com/wp-content/uploads/logo-mmc.png" group-title="Sri Lanka",MMC TV USA
+https://stream-hls.castr.net/6a060b924fdbded15614c97e/live_202e9750519411f1947233f0202499f0/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://sri-lanka.mom-gmr.org/uploads/tx_lfrogmom/media/13515-1360_import.png" group-title="Sri Lanka",Imai TV
 https://live20.bozztv.com/akamaissh101/ssh101/imaitv/playlist.m3u8
 
