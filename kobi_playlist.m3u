@@ -35,6 +35,9 @@ http://41.205.93.154/STARSPORTS1/index.m3u8
 #EXTINF:-1 tvg-id="Willow" tvg-name="Willow" tvg-logo="https://img.willow.tv/apps/wlw-nw-lgo.png" group-title=“Sport”,Willow
 https://amg01269-amg01269c1-firetv-us-5377.playouts.now.amagi.tv/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Willow" tvg-name="National Geographic" tvg-logo="https://img.willow.tv/apps/wlw-nw-lgo.png" group-title=“Geographic”,National Geographic
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:17:28:41&stream=373017&extension=ts&play_token=zCaGy5dtla
+
 #EXTINF:-1 tvg-id="Top Gear" tvg-name="Top Gear" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/TopGearLogo.svg/2560px-TopGearLogo.svg.png" group-title=“Sport”,Top Gear
 https://aegis-cloudfront-1.tubi.video/33ccaca5-a666-4b28-8578-55a9ab9f06d5/playlist.m3u8
 
