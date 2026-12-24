@@ -520,132 +520,6 @@ https://livetv-fa.tubi.video/nhra/nh.m3u8
 #EXTINF:-1 tvg-id="NFLChannel.us",NFL (720p)
 https://aegis-cloudfront-1.tubi.video/4237973e-9e8c-4ec6-95b3-b7363ce39470/playlist.m3u8
 
-#EXTINF:-1 tvg-id="NFLChannel.us",Star Sports 1 HD
-http:/87.255.35.150:18891
-
-#EXTINF:-1 tvg-id="NFLChannel.us",Star Sports 1 Hindi HD 
-http://87.255.35.150:18302
-
-#EXTINF:-1 tvg-id="NFLChannel.us",Star Sports 1 Tamil HD (1080р)
-http://87.255.35.150:18844
-
-#EXTINF:-1 tvg-id="NFLChannel.us",Star Sports 1 Telugu HD (1080р)
-http:/87.255.35.150:18881
-
-#EXTINF:-1 tvg-id="NFLChannel.us",Star Sports 2 HD (1080р)
-http://87.255.35.150:18828
-
-#EXTINF:-1 tvg-id="NFLChannel.us",Star Sports 2 Hindi (1080р)
-http:/87.255.35.150:18882
-
-#EXTINF:-1 tvg-id="NFLChannel.us",Star Sports 2 Telugu (576р)
-http://87.255.35.150:18280
-
-#EXTINF:-1 tvg-id="NFLChannel.us",Star Sports 3 (576р)
-http://87.255.35.150:18804
-
-#EXTINF:-1 tvg-id="NFLChannel.us",Star Sports Select 1 HD (1080р)
-http://87.255.35.150:18893
-
-#EXTINF:-1 tvg-id="NFLChannel.us",Star Sports Select 1 HD (1080р)
-http://87.255.35.150:18893
-
-#EXTINF:-1 tvg-id="NFLChannel.us",Star Sports Select 2 HD (1080р)
-http://87.255.35.150:18952
-
-#EXTINF:-1 tvg-id="NFLChannel.us",Sony Max 2 (576р)
-http://87.255.35.150:18841
-
-#EXTINF:-1 tvg-id="NFLChannel.us",Sony Pal (576р)
-http://87.255.35.150:18887
-
-#EXTINF:-1 tvg-id="NFLChannel.us",Sony Pix (1080р)
-http://87.255.35.150:18495
-
-#EXTINF:-1 tvg-id="NFLChannel.us",Sony Sports Ten 1 (1080р)
-http://87.255.35.150:18926
-
-#EXTINF:-1 tvg-id="NFLChannel.us",Sony Sports Ten 2 (1080р)
-http://87.255.35.150:18927
-
-#EXTINF:-1 tvg-id="NFLChannel.us",Sony Sports Ten 3 (1080р)
-http://87.255.35.150:18848
-
-#EXTINF:-1 tvg-id="NFLChannel.us",Sony Sports Ten 5 (1080р)
-http://87.255.35.150:18818
-
-#EXTINF:-1 tvg-id="NFLChannel.us",Sony Yay! (576p)
-http://87.255.35.150:18285
-
-
-#EXTINF:-1 tvg-id="NFLChannel.us",Star Maa Gold (576р)
-http://87.255.35.150:18815
-
-#EXTINF:-1 tvg-id="NFLChannel.us",Star Maa HD (1080р)
-http://87.255.35.150:18846
-
-#EXTINF:-1 tvg-id="NFLChannel.us",Star Maa Movies (576р)
-http:/87.255.35.150:18817
-
-#EXTINF:-1 tvg-id="NFLChannel.us",Star Maa Music (576p)
-http://87.255.35.150:18816
-
-#EXTINF:-1 tvg-id="NFLChannel.us",Star Movies HD (1080р)
-http://87.255.35.150:18301
-
-#EXTINF:-1 tvg-id="NFLChannel.us",Star Movies Select HD (1080р)
-http://87.255.35.150:18548
-
-
-#EXTINF:-1 tvg-id="",WBTV At the Movies [Geo-blocked]
-https://livetv-fa.tubi.video/wbd-at-the-movies/playlist.m3u8
-#EXTINF:-1 tvg-id="",WBTV Chasing Criminals [Geo-blocked]
-https://livetv-fa.tubi.video/wbd-chasing-criminals/playlist.m3u8
-#EXTINF:-1 tvg-id="",WBTV Classic Cinema [Geo-blocked]
-https://livetv-fa.tubi.video/wbd-classic-cinema/playlist.m3u8
-#EXTINF:-1 tvg-id="",WBTV Crime scenes [Geo-blocked]
-https://livetv-fa.tubi.video/wbd-crime-scenes/playlist.m3u8
-#EXTINF:-1 tvg-id="",WBTV Family Faves [Geo-blocked]
-https://livetv-fa.tubi.video/wbd-all-together-now/playlist.m3u8
-#EXTINF:-1 tvg-id="",WBTV Family Unscripted [Geo-blocked]
-https://livetv-fa.tubi.video/wbd-family-rules/playlist.m3u8
-#EXTINF:-1 tvg-id="",WBTV Generation Drama [Geo-blocked]
-https://livetv-fa.tubi.video/wbd-generation-drama/playlist.m3u8
-#EXTINF:-1 tvg-id="",WBTV Ghosts are Real [Geo-blocked]
-https://livetv-fa.tubi.video/wbd-supernatural/playlist.m3u8
-#EXTINF:-1 tvg-id="",WBTV HBO Boxing (1080p) [Geo-blocked]
-https://livetv-fa.tubi.video/wbd-hbo-boxing/playlist.m3u8
-#EXTINF:-1 tvg-id="",WBTV How To [Geo-blocked]
-https://livetv-fa.tubi.video/wbd-how-to/playlist.m3u8
-#EXTINF:-1 tvg-id="",WBTV In The Garage [Geo-blocked]
-https://livetv-fa.tubi.video/wbd-in-the-garage/playlist.m3u8
-#EXTINF:-1 tvg-id="",WBTV Living With Evil [Geo-blocked]
-https://livetv-fa.tubi.video/wbd-living-with-evil/playlist.m3u8
-#EXTINF:-1 tvg-id="",WBTV Love & Desire [Geo-blocked]
-https://livetv-fa.tubi.video/wbd-keeping-it-real/playlist.m3u8
-#EXTINF:-1 tvg-id="",WBTV Love and Marriage [Geo-blocked]
-https://livetv-fa.tubi.video/wbd-love-marriage/playlist.m3u8
-#EXTINF:-1 tvg-id="",WBTV Mysterious Worlds [Geo-blocked]
-https://livetv-fa.tubi.video/wbd-mysteries/playlist.m3u8
-#EXTINF:-1 tvg-id="",WBTV Nikita [Geo-blocked]
-https://livetv-fa.tubi.video/wbd-nikita/playlist.m3u8
-#EXTINF:-1 tvg-id="",WBTV On The Telly [Geo-blocked]
-https://livetv-fa.tubi.video/wbd-on-the-telly/playlist.m3u8
-#EXTINF:-1 tvg-id="",WBTV Paws and Claws [Geo-blocked]
-https://livetv-fa.tubi.video/wbd-paws-claws/playlist.m3u8
-#EXTINF:-1 tvg-id="",WBTV Sweet Escapes [Geo-blocked]
-https://livetv-fa.tubi.video/wbd-sweet-escapes/playlist.m3u8
-#EXTINF:-1 tvg-id="",WBTV The FBI [Geo-blocked]
-https://livetv-fa.tubi.video/wbd-the-fbi/playlist.m3u8
-#EXTINF:-1 tvg-id="",WBTV Travel and Adventure [Geo-blocked]
-https://livetv-fa.tubi.video/wbd-travel-and-adventure/playlist.m3u8
-#EXTINF:-1 tvg-id="",WBTV Unique Lives [Geo-blocked]
-https://livetv-fa.tubi.video/wbd-slice-life/playlist.m3u8
-#EXTINF:-1 tvg-id="",WBTV Watchlist [Geo-blocked]
-https://livetv-fa.tubi.video/wbd-watch-list/playlist.m3u8
-#EXTINF:-1 tvg-id="",WBTV Welcome Home [Geo-blocked]
-https://livetv-fa.tubi.video/wbd-welcome-home/playlist.m3u8
-
 #EXTINF:-1 tvg-id="XploreTV.us",Xplore (720p)
 https://aegis-cloudfront-1.tubi.video/4cfc30dc-1431-46b6-aea7-89a2e7d35823/playlist.m3u8
 
@@ -665,20 +539,8 @@ https://54045f0c40fd442c8b06df076aaf1e85.mediatailor.eu-west-1.amazonaws.com/v1/
 https://9be783d652cd4b099cf63e1dc134c4a3.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6181/master.m3u8
 #EXTINF:-1 tvg-id="RakutenTVDramaMovies.es@UK",Rakuten TV Drama Movies UK (1080p)
 https://fee09fd665814f51b939b6d106cf5f66.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6093/master.m3u8
-#EXTINF:-1 tvg-id="RakutenTVFamilyMovies.es@UK",Rakuten TV Family Movies UK (1080p)
-https://e3207568b726401995c25670faaf32e4.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6203/master.m3u8
-#EXTINF:-1 tvg-id="",Rakuten TV Reality UK (1080p)
-https://68f6dfd1f2bd415b9c42f1d383004b69.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6233/master.m3u8
-#EXTINF:-1 tvg-id="",Rakuten TV Romance Movies UK (1080p)
-https://2c88ed8c4df9479aa0c7138dc42115e2.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6194/master.m3u8
-#EXTINF:-1 tvg-id="",Rakuten TV Sci-Fi UK (1080p)
-https://sci-fi-rakuten-tv-uk.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6241/master.m3u8
-#EXTINF:-1 tvg-id="",Rakuten TV Thrillers UK (1080p)
-https://thriller-rakuten-tv-uk.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6482/master.m3u8
 
 
-#EXTINF:-1 tvg-logo="http://rafail1982.uz/logo/beIN SPORTS XTRA.png" group-title="Спортивные",beIN SPORTS XTRA
-http://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8
 
 #EXTINF:-1,More Than Sports TV
 http://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8
