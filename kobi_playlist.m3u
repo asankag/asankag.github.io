@@ -3,6 +3,9 @@
 https://rtmp01.voaplus.com/hls/6x6ik312qk4grfxocfcv.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.hirutv.lk/assets/images/logo.png" group-title="Sri Lanka",Hiru TV
+https://rpn.bozztv.com/slrclive/slrc/slrclive/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://en.wikipedia.org/wiki/File:Logo_of_Sri_Lanka_Rupavahini_Corporation.png" group-title="Sri Lanka",Rupavahini
 https://tv.hiruhost.com:1936/8012/8012/chunklist_w1929904244.m3u8
 
 #EXTINF:-1 tvg-logo="https://jayatv.lk/assets/jaya-tv-logo-BzBZriyp.png" group-title="Sri Lanka",Jaya TV
