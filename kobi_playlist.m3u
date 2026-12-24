@@ -26,14 +26,8 @@ https://stream-hls.castr.net/6a060b924fdbded15614c97e/live_202e9750519411f194723
 #EXTINF:-1 tvg-logo="https://sri-lanka.mom-gmr.org/uploads/tx_lfrogmom/media/13515-1360_import.png" group-title="Sri Lanka",Imai TV
 https://live20.bozztv.com/akamaissh101/ssh101/imaitv/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://img.einpresswire.com/medium/857272/willow-by-cricbuzz-logo.png" group-title="Sports",willow cricbuzz 
-https://tvsen5.aynascope.net/willowhd/index.m3u8
-
 #EXTINF:-1 tvg-logo="https://msports.pk/wp-content/uploads/2026/02/m-sports-300.png" group-title="Sports",M Sports
 https://cdn.rabta.stream/M-Sports/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://en.wikipedia.org/wiki/File:PTV_Sports.png" group-title="Sri Lanka",PTV Sports
-https://tvsen7.aynascope.net/Sports1/index.m3u8
 
 #EXTINF:-1 tvg-id="Star Sports" tvg-name="Star Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/en/2/22/Star_Sports_Network_logo.png" group-title=“Sport”,Star Sports HD
 http://41.205.93.154/STARSPORTS1/index.m3u8
