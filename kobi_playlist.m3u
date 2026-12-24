@@ -11,6 +11,9 @@ https://live.jayatv.lk/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://talenttv.lk/logo-footer.png" group-title="Sri Lanka",Talent TV
 https://cast.talenttv.lk/hls/mcrlo1ygwpu8x4bj/index.m3u8
 
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnMu8-QgUV2baloueEShivO63BXIzH8WtVnP6LQZW9mw&s=10" group-title="Sri Lanka",Ahasa TV
+https://ahasatv.lk/live-stream/rewind-3600.m3u8
+
 #EXTINF:-1 tvg-logo="https://sri-lanka.mom-gmr.org/uploads/tx_lfrogmom/media/13515-1360_import.png" group-title="Sri Lanka",Swarnavahini
 https://teledrama.ebc.lk/TTT/proxy.php
 
